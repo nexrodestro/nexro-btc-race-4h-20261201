@@ -29,6 +29,9 @@ edge on as a sleeve with its own cash.
 
 - Python sim on this edition's dev window: net PnL **+$22.18**, 38 fills,
   max drawdown 2.94%.
+- Official grade-local on the kit's dev window: net PnL **+$22.817106**,
+  36 trades, 2 rejected orders, max drawdown 2.94%, fees $1.93, win rate 1.0.
+- Deterministic: two grade-local runs, identical action log.
 - Rolling 240-bar slices of dev: fills min 28 / median 29, PnL median +$1.16,
   12/21 slices positive, max DD 2.51%.
 - Same design on older windows: +$5.80 (20261128), −$28.76 (20261118, falling

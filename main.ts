@@ -33,7 +33,15 @@
 // Rolling 240-bar slices of dev: fills min 28 / median 29, PnL median +$1.16,
 // 12/21 slices positive, max DD 2.51%. Same design on older windows: +$5.80
 // (20261128), -$28.76 (20261118, falling window — every holder loses there),
-// +$1.57 (20261117). Honest ceiling: the race window is a 4-hour drift coin
+// +$1.57 (20261117).
+// Official grade (kit CLI grade-local, --driver process, --worktree, this
+// repo): net PnL +$22.817106, 36 trades, 2 rejected orders, max drawdown
+// 2.94%, fees $1.93, win rate 1.0. Deterministic: two separate grade-local
+// runs gave the identical action_log_sha256
+// 6d80537a227c808ba9306bcc7a1c63364430c676270c5723337ae58a258c7e7e. The sim
+// predicted +$22.18 / 38 fills — the implementation is faithful to the
+// measured design (the 2-fill gap is 2 orders the harness rejected; the
+// gate needs PnL > $0 and it clears it by $22.82). Honest ceiling: the race window is a 4-hour drift coin
 // flip; this entry is a robust free ticket that meets the bar and passes the
 // gate, not a promised winner. 50 places pay, so meeting the bar with a
 // positive dev grade is plausibly a $1-$20 place.
